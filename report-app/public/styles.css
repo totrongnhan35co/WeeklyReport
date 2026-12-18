@@ -303,7 +303,7 @@ button.active-toggle { background: var(--brand-soft); border-color: #a5b4fc; col
   min-height: 24px;
 }
 .field label { font-size: 12px; font-weight: 600; color: #475569; }
-input[type="text"], input[type="password"], input[type="date"], textarea, select {
+input[type="text"], input[type="number"], input[type="password"], input[type="date"], textarea, select {
   font: inherit;
   padding: 8px 11px;
   border: 1px solid var(--line-strong);
@@ -854,6 +854,12 @@ button.sec-pill.active:hover:not(:disabled) {
 
 /* ---------------- Quick Progress Chips ---------------- */
 .progress-wrap { display: flex; flex-direction: column; gap: 5px; }
+.progress-input-box { position: relative; display: flex; align-items: center; }
+.progress-input-box input { padding-right: 28px; }
+.progress-suffix {
+  position: absolute; right: 10px;
+  color: var(--muted); font-size: 13px; font-weight: 600; pointer-events: none;
+}
 .progress-chips { display: flex; gap: 4px; flex-wrap: wrap; }
 .progress-chip {
   padding: 2px 7px;

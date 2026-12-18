@@ -706,26 +706,38 @@ function renderTask(t, pi, ti) {
     t.detail_images.length ? imgGrid : null,
   ]);
 
-  const progressField = field('Tiến độ (%)', t.progress, v => t.progress = v, { placeholder: '100%', list: 'progressOptions', voice: false });
-  const progressInput = progressField.querySelector('input');
-  if (progressInput) {
-    progressInput.addEventListener('blur', () => {
-      const raw = progressInput.value.trim();
-      if (/^\d{1,3}$/.test(raw)) {
-        const clamped = Math.min(100, Math.max(0, Number(raw)));
-        progressInput.value = `${clamped}%`;
-        t.progress = progressInput.value;
-        markDirty(true);
-      }
-    });
-  }
+  const progressNum = String(t.progress || '').replace(/\D+/g, '');
+  const progressInput = el('input', {
+    type: 'number',
+    min: '0',
+    max: '100',
+    step: '1',
+    inputmode: 'numeric',
+    placeholder: '0 - 100',
+    value: progressNum,
+    oninput: () => {
+      const digits = progressInput.value.replace(/\D+/g, '');
+      const num = digits === '' ? '' : String(Math.min(100, Number(digits)));
+      if (progressInput.value !== num) progressInput.value = num;
+      t.progress = num === '' ? '' : `${num}%`;
+      progressChips.querySelectorAll('.progress-chip').forEach(b => b.classList.toggle('active', b.textContent === t.progress));
+      markDirty(true);
+    },
+  });
+  const progressField = el('div', { class: 'field' }, [
+    el('div', { class: 'field-head' }, [el('label', { text: 'Tiến độ (%)' })]),
+    el('div', { class: 'progress-input-box' }, [
+      progressInput,
+      el('span', { class: 'progress-suffix', text: '%' }),
+    ]),
+  ]);
   const progressChips = el('div', { class: 'progress-chips' }, ['25%', '50%', '75%', '100%'].map(pct =>
     el('button', {
       type: 'button',
       class: 'progress-chip' + (t.progress === pct ? ' active' : ''),
       onclick: () => {
         t.progress = pct;
-        if (progressInput) progressInput.value = pct;
+        progressInput.value = pct.replace('%', '');
         progressChips.querySelectorAll('.progress-chip').forEach(b => b.classList.toggle('active', b.textContent === pct));
         markDirty(true);
       },
