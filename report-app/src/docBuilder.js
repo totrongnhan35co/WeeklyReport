@@ -279,11 +279,11 @@ function taskRow(task, oleCollector) {
   return new TableRow({
     height: { value: 560, rule: HeightRule.ATLEAST },
     children: [
-      textCell(task.ma_cv || '', GRID[0], { alignment: AlignmentType.CENTER, verticalAlign: VerticalAlign.TOP }),
+      textCell(task.ma_cv || '', GRID[0], { alignment: AlignmentType.CENTER, verticalAlign: VerticalAlign.CENTER }),
       textCell(task.title || '', GRID[1], { verticalAlign: VerticalAlign.CENTER }),
       cell(detailChildren, widthOf([2, 3, 4]), { columnSpan: 3, verticalAlign: VerticalAlign.TOP }),
-      textCell(task.time_period || '', widthOf([5, 6, 7]), { columnSpan: 3, verticalAlign: VerticalAlign.CENTER }),
-      textCell(task.progress || '', GRID[8], { verticalAlign: VerticalAlign.CENTER }),
+      textCell(task.time_period || '', widthOf([5, 6, 7]), { columnSpan: 3, alignment: AlignmentType.CENTER, verticalAlign: VerticalAlign.CENTER }),
+      textCell(task.progress || '', GRID[8], { alignment: AlignmentType.CENTER, verticalAlign: VerticalAlign.CENTER }),
       textCell(task.issues || '', GRID[9], { verticalAlign: VerticalAlign.CENTER }),
     ],
   });
@@ -307,7 +307,7 @@ function pendingRow(item) {
   return new TableRow({
     height: { value: 354, rule: HeightRule.ATLEAST },
     children: [
-      textCell(item.ma_cv || '', GRID[0], { alignment: AlignmentType.CENTER, verticalAlign: VerticalAlign.TOP }),
+      textCell(item.ma_cv || '', GRID[0], { alignment: AlignmentType.CENTER, verticalAlign: VerticalAlign.CENTER }),
       textCell(item.title || '', GRID[1], { verticalAlign: VerticalAlign.TOP }),
       textCell(item.status_now || '', widthOf([2, 3, 4]), { columnSpan: 3, verticalAlign: VerticalAlign.TOP }),
       textCell(item.next_step || '', widthOf([5, 6, 7, 8]), { columnSpan: 4, verticalAlign: VerticalAlign.TOP }),

@@ -706,6 +706,33 @@ function renderTask(t, pi, ti) {
     t.detail_images.length ? imgGrid : null,
   ]);
 
+  const progressField = field('Tiến độ (%)', t.progress, v => t.progress = v, { placeholder: '100%', list: 'progressOptions', voice: false });
+  const progressInput = progressField.querySelector('input');
+  if (progressInput) {
+    progressInput.addEventListener('blur', () => {
+      const raw = progressInput.value.trim();
+      if (/^\d{1,3}$/.test(raw)) {
+        const clamped = Math.min(100, Math.max(0, Number(raw)));
+        progressInput.value = `${clamped}%`;
+        t.progress = progressInput.value;
+        markDirty(true);
+      }
+    });
+  }
+  const progressChips = el('div', { class: 'progress-chips' }, ['25%', '50%', '75%', '100%'].map(pct =>
+    el('button', {
+      type: 'button',
+      class: 'progress-chip' + (t.progress === pct ? ' active' : ''),
+      onclick: () => {
+        t.progress = pct;
+        if (progressInput) progressInput.value = pct;
+        progressChips.querySelectorAll('.progress-chip').forEach(b => b.classList.toggle('active', b.textContent === pct));
+        markDirty(true);
+      },
+    }, pct),
+  ));
+  const progressWrap = el('div', { class: 'progress-wrap' }, [progressField, progressChips]);
+
   return el('div', { class: 'row-card' }, [
     el('div', { class: 'row-top' }, [
       el('span', { class: 'badge', text: `CV #${ti + 1}` }),
@@ -731,9 +758,9 @@ function renderTask(t, pi, ti) {
       area('Chi tiết công việc', t.detail_content, v => t.detail_content = v, 'Nhập chi tiết công việc…', 3),
       docsWrap,
     ]),
-    el('div', { class: 'grid', style: 'margin-top:10px;grid-template-columns:1fr 1fr 2fr' }, [
+    el('div', { class: 'grid', style: 'margin-top:10px;grid-template-columns:1fr 1fr 2fr;align-items:start' }, [
       field('Thời gian thực hiện', t.time_period, v => t.time_period = v, { placeholder: 'DD/MM/YYYY', voice: false }),
-      field('Tiến độ (%)', t.progress, v => t.progress = v, { placeholder: '100%', list: 'progressOptions', voice: false }),
+      progressWrap,
       field('Vấn đề cần hỗ trợ', t.issues, v => t.issues = v, { placeholder: 'Nếu có' }),
     ]),
   ]);

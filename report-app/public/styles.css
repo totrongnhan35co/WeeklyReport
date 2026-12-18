@@ -851,3 +851,23 @@ button.sec-pill.active:hover:not(:disabled) {
   place-items: center;
 }
 .doc-img-del:hover:not(:disabled) { background: #b91c1c; border-color: #fff; }
+
+/* ---------------- Quick Progress Chips ---------------- */
+.progress-wrap { display: flex; flex-direction: column; gap: 5px; }
+.progress-chips { display: flex; gap: 4px; flex-wrap: wrap; }
+.progress-chip {
+  padding: 2px 7px;
+  font-size: 11px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+}
+.progress-chip:hover { border-color: var(--brand); color: var(--brand); background: var(--brand-soft); }
+.progress-chip.active {
+  background: var(--brand-soft);
+  border-color: #a5b4fc;
+  color: var(--brand);
+  font-weight: 600;
+}
