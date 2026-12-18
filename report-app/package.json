@@ -6,6 +6,7 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
+    "start:prod": "node src/migrate.js && node src/server.js",
     "dev": "node --watch src/server.js",
     "migrate": "node src/migrate.js",
     "db:start": "node src/dbControl.js start",

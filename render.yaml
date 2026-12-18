@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: weekly-report-app
+    runtime: node
+    rootDir: report-app
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start:prod
+    healthCheckPath: /api/health
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "4000"
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_NAME
+        value: weekly_report
+      - key: DB_SSL
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DOCX_FONT
+        value: UTM Avo
+      - key: LETTERHEAD_PATH
+        value: ./assets/letterhead.png

@@ -4,6 +4,9 @@ const mysql = require('mysql2/promise');
 const path = require('path');
 require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
+const useSsl = process.env.DB_SSL === 'true'
+  || (process.env.DB_HOST || '').includes('tidbcloud.com');
+
 const BASE = {
   host: process.env.DB_HOST || '127.0.0.1',
   port: Number(process.env.DB_PORT || 3306),
@@ -17,6 +20,7 @@ const BASE = {
   // MySQL 8+/26 dung caching_sha2_password; cho phep lay public key tren ket noi
   // noi bo (khong TLS) de tranh loi PUBLIC_KEY_RETRIEVAL_NOT_ALLOWED.
   allowPublicKeyRetrieval: true,
+  ...(useSsl ? { ssl: { minVersion: 'TLSv1.2', rejectUnauthorized: true } } : {}),
 };
 
 const DB_NAME = process.env.DB_NAME || 'weekly_report';
