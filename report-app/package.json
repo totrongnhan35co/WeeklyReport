@@ -1,0 +1,21 @@
+{
+  "name": "weekly-report-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web app tao bao cao tuan (MDS.PED.WI27-FM01) tu dong xuat file .docx theo template",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node src/migrate.js",
+    "db:start": "node src/dbControl.js start",
+    "db:stop": "node src/dbControl.js stop",
+    "db:status": "node src/dbControl.js status"
+  },
+  "dependencies": {
+    "docx": "^9.0.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.3"
+  }
+}

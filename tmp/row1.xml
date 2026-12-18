@@ -1,0 +1,193 @@
+<w:tr w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w14:paraId="53376BED" w14:textId="77777777">
+<w:trPr>
+<w:trHeight w:val="704"/>
+</w:trPr>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="1458" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="center"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="58B11B7E" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>Mã CV</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="3420" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="center"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="1D788FA3" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>Công việc</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="8100" w:type="dxa"/>
+<w:gridSpan w:val="3"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="center"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="352B120B" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>Chi tiết công việc</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2340" w:type="dxa"/>
+<w:gridSpan w:val="3"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="506001D1" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t xml:space="preserve">Thời gian thực </w:t>
+</w:r>
+</w:p>
+<w:p w14:paraId="0E329641" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>hiện</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="1845" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="center"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="45BB0199" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>Tiến độ (% hoàn thành)</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="4635" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="center"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="32391716" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:t>Vấn đề cần hỗ trợ (nếu có)</w:t>
+</w:r>
+</w:p>
+</w:tc>
+</w:tr>

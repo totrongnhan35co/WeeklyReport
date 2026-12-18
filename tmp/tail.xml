@@ -1,0 +1,69 @@
+<w:p w14:paraId="6AF8E619" w14:textId="77777777" w:rsidR="00641C75" w:rsidRPr="008A1E5D" w:rsidRDefault="00641C75" w:rsidP="00DF0723">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+</w:p>
+<w:p w14:paraId="69A02FFC" w14:textId="77777777" w:rsidR="00F016CA" w:rsidRPr="008A1E5D" w:rsidRDefault="00F016CA" w:rsidP="00DF0723">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+</w:p>
+<w:p w14:paraId="415DCDC2" w14:textId="77777777" w:rsidR="009A23F0" w:rsidRPr="008A1E5D" w:rsidRDefault="00DD1679" w:rsidP="00781E45">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:i/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t xml:space="preserve">Ký tên/ </w:t>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:i/>
+</w:rPr>
+<w:t>Signatur</w:t>
+</w:r>
+<w:r w:rsidR="00781E45" w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:i/>
+</w:rPr>
+<w:t>e</w:t>
+</w:r>
+</w:p>
+<w:p w14:paraId="46AB64F1" w14:textId="77777777" w:rsidR="00BF4B38" w:rsidRPr="008A1E5D" w:rsidRDefault="001368AD">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo"/>
+</w:rPr>
+<w:t>Tô Trọng Nhân</w:t>
+</w:r>
+</w:p>
+<w:sectPr w:rsidR="00BF4B38" w:rsidRPr="008A1E5D" w:rsidSect="0052616B">
+<w:footerReference w:type="default" r:id="rId8"/>
+<w:headerReference w:type="first" r:id="rId9"/>
+<w:footerReference w:type="first" r:id="rId10"/>
+<w:pgSz w:w="23814" w:h="16839" w:orient="landscape" w:code="8"/>
+<w:pgMar w:top="1077" w:right="1080" w:bottom="1077" w:left="680" w:header="0" w:footer="340" w:gutter="0"/>
+<w:cols w:space="720"/>
+<w:titlePg/>
+<w:docGrid w:linePitch="360"/>
+</w:sectPr>

@@ -1,0 +1,68 @@
+---- TABLE START ----
+gridCols: 2358, 10350, 2814, 6748
+ROW0(4): {w=2358} "Ngày/Date: " | {w=10350} "17/12/2026" | {w=2814} "Người gửi/ From: " | {w=6748} "Tô Trọng Nhân"
+ROW1(4): {w=2358} "Người nhận/ To: " | {w=10350} "DIPES TEAM" | {w=2814} "Nhóm/ Group: " | {w=6748} "Solutions Development"
+ROW2(4): {w=2358} "Đồng gửi/ Cc:" | {w=10350} "Lữ Thị Diễm Trang" | {w=2814} "Về việc/ Subject: " | {w=6748} "Weekly Report"
+---- TABLE END ----
+[P] style= jc= sz= bold=false :: ""
+[P] style= jc= sz= bold=false :: "Nội dung/ Contents:"
+---- TABLE START ----
+gridCols: 1458, 3420, 1936, 3917, 2247, 402, 1100, 838, 1845, 4635
+ROW0(7): {w=4878 span=2} "Project name: DA-GIAHUY-05-26 (02 R60 APL  ANTI GRAVITY TẠI INDIA)" | {w=1936} " SaaS" | {w=3917} " Desktop app" | {w=2247} " Mobile" | {w=1502 span=2} " R -Link" | {w=2683 span=2} " Other: " | {w=4635} "1.0.2.3"
+ROW1(6): {w=1458} "Mã CV" | {w=3420} "Công việc" | {w=8100 span=3} "Chi tiết công việc" | {w=2340 span=3} "Thời gian thực  ¶ hiện" | {w=1845} "Tiến độ (% hoàn thành)" | {w=4635} "Vấn đề cần hỗ trợ (nếu có)"
+ROW2(1): {w=21798 span=10} "Công việc"
+ROW3(6): {w=1458} "" | {w=3420} "Vẽ flow Function Development theo phiếu YCTN: NPF.DP26-00074" | {w=8100 span=3} "Nội dung: ¶ Vẽ Flow tính năng ¶ Cập nhật tài liệu SRS ¶ Tài liệu: ¶ \\\\192.168.11.253\\mlg-office\\15. PROJECTS\\10_Solution Development\\03_Project\\23_DA-GIAHUY-05-25-India\\01_Project planning\\03_System Specification\\v1.0.2.3\\MDS.QP03-FM12 v1.5-SRS_R-Link_Centery_India_v11_261215.pdf" | {w=2340 span=3} "14/12/2026" | {w=1845} "100%" | {w=4635} ""
+ROW4(6): {w=1458} "" | {w=3420} "Phát triển tính năng kiểm tra tính hợp lệ của Tên Message (Template) trước khi gửi dữ liệu in" | {w=8100 span=3} "Nội dung: ¶ Ràng buộc điều kiện kiểm tra dữ liệu liệu template trước khi gửi dữ liệu in ¶ Xuất tín hiệu lỗi cho PLC thông qua Camera ¶ Tài liệu: " | {w=2340 span=3} "15/12/2026" | {w=1845} "100%" | {w=4635} ""
+ROW5(6): {w=1458} "" | {w=3420} "Tối ưu luồng đọc dữ liệu từ Database" | {w=8100 span=3} "Nội dung: ¶ Thêm trạng thái loading khi xử lý dữ liệu lớn ¶ Tối ưu luồng tạo job tránh đơ giao diện. ¶ Tài liệu:" | {w=2340 span=3} "16/12/2026" | {w=1845} "100%" | {w=4635} ""
+ROW6(6): {w=1458} "" | {w=3420} "Viết TestCase + gửi YCKT cho phần mềm R-Link Centery India v1.0.2.3" | {w=8100 span=3} "Nội dung: ¶ Viết TestCase + gửi YCKT cho phần mềm R-Link Centery India v1.0.2.3 ¶ Tài liệu:" | {w=2340 span=3} "17/12/2026" | {w=1845} "100%" | {w=4635} ""
+ROW7(1): {w=21798 span=10} "Pending Tasks from Previous Weeks:"
+ROW8(5): {w=1458} "Mã CV" | {w=3420} "Công việc" | {w=8100 span=3} "Hiện trạng công việc" | {w=4185 span=4} "Bước tiếp theo" | {w=4635} "Thời gian kết thúc công việc theo yêu cầu"
+ROW9(5): {w=1458} "" | {w=3420} "" | {w=8100 span=3} "" | {w=4185 span=4} "" | {w=4635} ""
+ROW10(1): {w=21798 span=10} "Next Actions:"
+ROW11(1): {w=21798 span=10} "Process Management: "
+ROW12(2): {w=13380 span=6} "Công việc (Nội dung bên dưới có thể thay đổi)" | {w=8418 span=4} "Trạng Thái"
+ROW13(2): {w=13380 span=6} "Phiếu yêu cầu tính năng" | {w=8418 span=4} ""
+ROW14(2): {w=13380 span=6} "Viết test case" | {w=8418 span=4} ""
+ROW15(2): {w=13380 span=6} "Kiểm tra R&amp;D: Phiếu yêu cầu kiểm tra nội bộ" | {w=8418 span=4} ""
+ROW16(2): {w=13380 span=6} "Gửi yêu cầu kiểm tra" | {w=8418 span=4} ""
+ROW17(2): {w=13380 span=6} "Theo dõi và fix bugs ¶ Ghi chú một trong những tình trạng như sau: ¶ Không có" | {w=8418 span=4} ""
+ROW18(2): {w=13380 span=6} "Bàn giao sản phẩm ¶ Ghi chú một trong những tình trạng sau: ¶ Không có" | {w=8418 span=4} ""
+ROW19(2): {w=13380 span=6} "Tài liệu ISO" | {w=8418 span=4} ""
+---- TABLE END ----
+[P] style= jc= sz= bold=false :: ""
+---- TABLE START ----
+gridCols: 1458, 3420, 1936, 3917, 2247, 402, 1100, 838, 1845, 4635
+ROW0(7): {w=4878 span=2} "Project name: DA-GIAHUY-01-26 " | {w=1936} " SaaS" | {w=3917} " Desktop app" | {w=2247} " Mobile" | {w=1502 span=2} " R -Link" | {w=2683 span=2} " Other: " | {w=4635} "1.0.1.2"
+ROW1(6): {w=1458} "Mã CV" | {w=3420} "Công việc" | {w=8100 span=3} "Chi tiết công việc" | {w=2340 span=3} "Thời gian thực  ¶ hiện" | {w=1845} "Tiến độ (% hoàn thành)" | {w=4635} "Vấn đề cần hỗ trợ (nếu có)"
+ROW2(1): {w=21798 span=10} "Công việc"
+ROW3(6): {w=1458} "" | {w=3420} "Thiết lập môi trường Trend Micro &amp; kiểm thử đối chứng bản cũ vs bản mới" | {w=8100 span=3} "Nội dung: ¶ Kiểm thử đối chứng thực tế trên Trend Micro ¶ Cài đặt môi trường test Trend Micro Internet Security 17.9.1187 (cập nhật dữ liệu mới nhất, để trống hoàn toàn Exception Lists). ¶ Tái hiện thành công lỗi trên bản cũ chưa ký .exe (Ransomware Program Blocked ngay khi đăng nhập). ¶ Kiểm chứng bản mới đã ký đầy đủ chữ ký số ¶ Tài liệu:" | {w=2340 span=3} "11/12/2026" | {w=1845} "100%" | {w=4635} ""
+ROW4(1): {w=21798 span=10} "Pending Tasks from Previous Weeks:"
+ROW5(5): {w=1458} "Mã CV" | {w=3420} "Công việc" | {w=8100 span=3} "Hiện trạng công việc" | {w=4185 span=4} "Bước tiếp theo" | {w=4635} "Thời gian kết thúc công việc theo yêu cầu"
+ROW6(5): {w=1458} "" | {w=3420} "" | {w=8100 span=3} "" | {w=4185 span=4} "" | {w=4635} ""
+ROW7(1): {w=21798 span=10} "Next Actions:"
+ROW8(1): {w=21798 span=10} "Process Management: "
+ROW9(2): {w=13380 span=6} "Công việc (Nội dung bên dưới có thể thay đổi)" | {w=8418 span=4} "Trạng Thái"
+ROW10(2): {w=13380 span=6} "Phiếu yêu cầu tính năng" | {w=8418 span=4} ""
+ROW11(2): {w=13380 span=6} "Viết test case" | {w=8418 span=4} ""
+ROW12(2): {w=13380 span=6} "Kiểm tra R&amp;D: Phiếu yêu cầu kiểm tra nội bộ" | {w=8418 span=4} ""
+ROW13(2): {w=13380 span=6} "Gửi yêu cầu kiểm tra" | {w=8418 span=4} ""
+ROW14(2): {w=13380 span=6} "Theo dõi và fix bugs ¶ Ghi chú một trong những tình trạng như sau: ¶ Không có" | {w=8418 span=4} ""
+ROW15(2): {w=13380 span=6} "Bàn giao sản phẩm ¶ Ghi chú một trong những tình trạng sau: ¶ Không có" | {w=8418 span=4} ""
+ROW16(2): {w=13380 span=6} "Tài liệu ISO" | {w=8418 span=4} ""
+---- TABLE END ----
+[P] style= jc= sz= bold=false :: ""
+[P] style= jc= sz= bold=false :: ""
+[P] style= jc= sz= bold=false :: "Ký tên/ Signature"
+[P] style= jc= sz= bold=false :: "Tô Trọng Nhân"
+[sectPr]
+=== SECTPR ===
+<w:sectPr w:rsidR="00BF4B38" w:rsidRPr="008A1E5D" w:rsidSect="0052616B">
+<w:footerReference w:type="default" r:id="rId8"/>
+<w:headerReference w:type="first" r:id="rId9"/>
+<w:footerReference w:type="first" r:id="rId10"/>
+<w:pgSz w:w="23814" w:h="16839" w:orient="landscape" w:code="8"/>
+<w:pgMar w:top="1077" w:right="1080" w:bottom="1077" w:left="680" w:header="0" w:footer="340" w:gutter="0"/>
+<w:cols w:space="720"/>
+<w:titlePg/>
+<w:docGrid w:linePitch="360"/>
+</w:sectPr

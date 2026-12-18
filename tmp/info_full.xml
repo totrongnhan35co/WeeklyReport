@@ -1,0 +1,358 @@
+<w:tbl>
+<w:tblPr>
+<w:tblW w:w="22270" w:type="dxa"/>
+<w:tblLook w:val="01E0" w:firstRow="1" w:lastRow="1" w:firstColumn="1" w:lastColumn="1" w:noHBand="0" w:noVBand="0"/>
+</w:tblPr>
+<w:tblGrid>
+<w:gridCol w:w="2358"/>
+<w:gridCol w:w="10350"/>
+<w:gridCol w:w="2814"/>
+<w:gridCol w:w="6748"/>
+</w:tblGrid>
+<w:tr w:rsidR="0052616B" w:rsidRPr="008A1E5D" w14:paraId="1E98A1E7" w14:textId="77777777" w:rsidTr="005B54C5">
+<w:trPr>
+<w:trHeight w:val="382"/>
+</w:trPr>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2358" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="63EAEDB8" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="0052616B" w:rsidP="005010F9">
+<w:pPr>
+<w:spacing w:before="240" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>Ngày/</w:t>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:i/>
+</w:rPr>
+<w:t xml:space="preserve">Date: </w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="10350" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="46AE981D" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="001D0A2D" w:rsidP="005010F9">
+<w:pPr>
+<w:spacing w:before="240" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>1</w:t>
+</w:r>
+<w:r w:rsidR="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>7</w:t>
+</w:r>
+<w:r w:rsidR="00C37747" w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>/</w:t>
+</w:r>
+<w:r w:rsidR="00BD6BA8" w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>1</w:t>
+</w:r>
+<w:r w:rsidR="000B1B87">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>2</w:t>
+</w:r>
+<w:r w:rsidR="003B6E2D" w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>/</w:t>
+</w:r>
+<w:r w:rsidR="00883A02" w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>202</w:t>
+</w:r>
+<w:r w:rsidR="00FF1C6E" w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>6</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2814" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="330E7C6F" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="0052616B" w:rsidP="005010F9">
+<w:pPr>
+<w:spacing w:before="240" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t xml:space="preserve">Người gửi/ </w:t>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:i/>
+</w:rPr>
+<w:t xml:space="preserve">From: </w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="6748" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="4DC87761" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="001368AD" w:rsidP="005010F9">
+<w:pPr>
+<w:spacing w:before="240" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>Tô Trọng Nhân</w:t>
+</w:r>
+</w:p>
+</w:tc>
+</w:tr>
+<w:tr w:rsidR="0052616B" w:rsidRPr="008A1E5D" w14:paraId="36B451C0" w14:textId="77777777" w:rsidTr="005B54C5">
+<w:trPr>
+<w:trHeight w:val="396"/>
+</w:trPr>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2358" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="6087D057" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="0052616B" w:rsidP="0052616B">
+<w:pPr>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t xml:space="preserve">Người nhận/ </w:t>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:i/>
+</w:rPr>
+<w:t xml:space="preserve">To: </w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="10350" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="55508700" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="00883A02" w:rsidP="00214D0A">
+<w:pPr>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>DIPES TEAM</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2814" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="0D57EC56" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="0052616B" w:rsidP="0052616B">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1966"/>
+</w:tabs>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t xml:space="preserve">Nhóm/ </w:t>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:i/>
+</w:rPr>
+<w:t xml:space="preserve">Group: </w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="6748" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="011250D9" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="00883A02" w:rsidP="00C37747">
+<w:pPr>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:lang w:val="vi-VN"/>
+</w:rPr>
+<w:t>Solutions Development</w:t>
+</w:r>
+</w:p>
+</w:tc>
+</w:tr>
+<w:tr w:rsidR="0052616B" w:rsidRPr="008A1E5D" w14:paraId="36FFC761" w14:textId="77777777" w:rsidTr="005B54C5">
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2358" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="3EB10014" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="0052616B" w:rsidP="0052616B">
+<w:pPr>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t xml:space="preserve">Đồng gửi/ </w:t>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:i/>
+</w:rPr>
+<w:t>Cc:</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="10350" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="275CCF97" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="00883A02" w:rsidP="0052616B">
+<w:pPr>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>Lữ Thị Diễm Trang</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2814" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="2E94A2E8" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="0052616B" w:rsidP="0052616B">
+<w:pPr>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t xml:space="preserve">Về việc/ </w:t>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:i/>
+</w:rPr>
+<w:t xml:space="preserve">Subject: </w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="6748" w:type="dxa"/>
+</w:tcPr>
+<w:p w14:paraId="173A69F6" w14:textId="77777777" w:rsidR="0052616B" w:rsidRPr="008A1E5D" w:rsidRDefault="00883A02" w:rsidP="0052616B">
+<w:pPr>
+<w:spacing w:before="60" w:after="60"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+</w:rPr>
+<w:t>Weekly Report</w:t>
+</w:r>
+</w:p>
+</w:tc>
+</w:tr>
+</w:tbl>

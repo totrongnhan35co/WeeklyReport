@@ -1,0 +1,506 @@
+<w:tr w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w14:paraId="507CA41F" w14:textId="77777777">
+<w:trPr>
+<w:trHeight w:val="484"/>
+</w:trPr>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="4878" w:type="dxa"/>
+<w:gridSpan w:val="2"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="bottom"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="3405D844" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+<w:t>Project name:</w:t>
+</w:r>
+<w:r w:rsidRPr="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+<w:t xml:space="preserve"> DA-GIAHUY-0</w:t>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+<w:t>5</w:t>
+</w:r>
+<w:r w:rsidRPr="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+<w:t xml:space="preserve">-26 </w:t>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+<w:t>(</w:t>
+</w:r>
+<w:r w:rsidRPr="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+<w:t>02 R60 APL  ANTI GRAVITY TẠI INDIA</w:t>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:u w:val="single"/>
+</w:rPr>
+<w:t>)</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="1936" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="bottom"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="5F468889" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="begin">
+<w:ffData>
+<w:name w:val=""/>
+<w:enabled/>
+<w:calcOnExit w:val="0"/>
+<w:checkBox>
+<w:sizeAuto/>
+<w:default w:val="0"/>
+</w:checkBox>
+</w:ffData>
+</w:fldChar>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:instrText xml:space="preserve"> FORMCHECKBOX </w:instrText>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:r>
+<w:r w:rsidRPr="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="end"/>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:t xml:space="preserve"> SaaS</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="3917" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="bottom"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="2FF0D5D3" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="begin">
+<w:ffData>
+<w:name w:val="Check2"/>
+<w:enabled/>
+<w:calcOnExit w:val="0"/>
+<w:checkBox>
+<w:sizeAuto/>
+<w:default w:val="0"/>
+</w:checkBox>
+</w:ffData>
+</w:fldChar>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:instrText xml:space="preserve"> FORMCHECKBOX </w:instrText>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="separate"/>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="end"/>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:t xml:space="preserve"> Desktop app</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2247" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="bottom"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="4547C243" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="begin">
+<w:ffData>
+<w:name w:val="Check3"/>
+<w:enabled/>
+<w:calcOnExit w:val="0"/>
+<w:checkBox>
+<w:sizeAuto/>
+<w:default w:val="0"/>
+</w:checkBox>
+</w:ffData>
+</w:fldChar>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:instrText xml:space="preserve"> FORMCHECKBOX </w:instrText>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:r>
+<w:r w:rsidRPr="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="end"/>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:t xml:space="preserve"> Mobile</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="1502" w:type="dxa"/>
+<w:gridSpan w:val="2"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="bottom"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="6CF47089" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="begin">
+<w:ffData>
+<w:name w:val=""/>
+<w:enabled/>
+<w:calcOnExit w:val="0"/>
+<w:checkBox>
+<w:sizeAuto/>
+<w:default w:val="1"/>
+</w:checkBox>
+</w:ffData>
+</w:fldChar>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:instrText xml:space="preserve"> FORMCHECKBOX </w:instrText>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="separate"/>
+</w:r>
+<w:r w:rsidRPr="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="end"/>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:t xml:space="preserve"> R -Link</w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="2683" w:type="dxa"/>
+<w:gridSpan w:val="2"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="bottom"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="788E1CB2" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="003F3BA8" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="begin">
+<w:ffData>
+<w:name w:val=""/>
+<w:enabled/>
+<w:calcOnExit w:val="0"/>
+<w:checkBox>
+<w:sizeAuto/>
+<w:default w:val="0"/>
+</w:checkBox>
+</w:ffData>
+</w:fldChar>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:instrText xml:space="preserve"> FORMCHECKBOX </w:instrText>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="separate"/>
+</w:r>
+<w:r w:rsidRPr="003F3BA8">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:fldChar w:fldCharType="end"/>
+</w:r>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:t xml:space="preserve"> Other: </w:t>
+</w:r>
+</w:p>
+</w:tc>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="4635" w:type="dxa"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="center"/>
+</w:tcPr>
+<w:p w14:paraId="7EEFCC46" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>1.0.</w:t>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+</w:rPr>
+<w:t>2.3</w:t>
+</w:r>
+</w:p>
+</w:tc>
+</w:tr>

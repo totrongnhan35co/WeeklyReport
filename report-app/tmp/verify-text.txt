@@ -1,0 +1,124 @@
+Ngày/	Date:
+17/12/2026
+Người gửi/ From:
+Tô Trọng Nhân
+Người nhận/ To:
+DIPES TEAM
+Nhóm/ Group:
+Solutions Development
+Đồng gửi/ Cc:
+Lữ Thị Diễm Trang
+Về việc/ Subject:
+Weekly Report
+Nội dung/ Contents:
+Project name: 	DA-GIAHUY-05-26	 (02 R60 APL ANTI GRAVITY TẠI INDIA)
+☐	 SaaS
+☐	 Desktop app
+☐	 Mobile
+☑	 R -Link
+Other:
+1.0.2.3
+Mã CV
+Công việc
+Chi tiết công việc
+Thời gian thực
+hiện
+Tiến độ (% hoàn thành)
+Vấn đề cần hỗ trợ (nếu có)
+Công việc	:
+Vẽ flow Function Development theo phiếu YCTN: NPF.DP26-00074
+Nội dung:
+•	Vẽ Flow tính năng
+•	Cập nhật tài liệu SRS
+Tài liệu:
+\\192.168.11.253\mlg-office\15. PROJECTS\10_Solution Development\03_Project\23_DA-GIAHUY-05-25-India\01_Project planning\03_System Specification\v1.0.2.3\MDS.QP03-FM12 v1.5-SRS_R-Link_Centery_India_v11_261215.pdf
+14/12/2026
+100%
+Phát triển tính năng kiểm tra tính hợp lệ của Tên Message (Template) trước khi gửi dữ liệu in
+Nội dung:
+•	Ràng buộc điều kiện kiểm tra dữ liệu template trước khi gửi dữ liệu in
+•	Xuất tín hiệu lỗi cho PLC thông qua Camera
+Tài liệu:
+15/12/2026
+100%
+Tối ưu luồng đọc dữ liệu từ Database
+Nội dung:
+•	Thêm trạng thái loading khi xử lý dữ liệu lớn
+•	Tối ưu luồng tạo job tránh đơ giao diện.
+Tài liệu:
+16/12/2026
+100%
+Viết TestCase + gửi YCKT cho phần mềm R-Link Centery India v1.0.2.3
+Nội dung:
+•	Viết TestCase + gửi YCKT cho phần mềm R-Link Centery India v1.0.2.3
+Tài liệu:
+17/12/2026
+100%
+Pending Tasks from Previous Weeks	:
+Mã CV
+Công việc
+Hiện trạng công việc
+Bước tiếp theo
+Thời gian kết thúc công việc theo yêu cầu
+Next Actions	:
+Process Management	:
+Công việc (Nội dung bên dưới có thể thay đổi)
+Trạng Thái
+Phiếu yêu cầu tính năng
+Viết test case
+Kiểm tra R&amp;D: Phiếu yêu cầu kiểm tra nội bộ
+Gửi yêu cầu kiểm tra
+Theo dõi và fix bugs
+Ghi chú một trong những tình trạng như sau:
+Không có
+Bàn giao sản phẩm
+Ghi chú một trong những tình trạng sau:
+Không có
+Tài liệu ISO
+Project name: 	DA-GIAHUY-01-26
+☐	 SaaS
+☑	 Desktop app
+☐	 Mobile
+☐	 R -Link
+Other:
+1.0.1.2
+Mã CV
+Công việc
+Chi tiết công việc
+Thời gian thực
+hiện
+Tiến độ (% hoàn thành)
+Vấn đề cần hỗ trợ (nếu có)
+Công việc	:
+Thiết lập môi trường Trend Micro &amp; kiểm thử đối chứng bản cũ vs bản mới
+Nội dung:
+•	Kiểm thử đối chứng thực tế trên Trend Micro
+•	Cài đặt môi trường test Trend Micro Internet Security 17.9.1187 (cập nhật dữ liệu mới nhất, để trống hoàn toàn Exception Lists).
+•	Tái hiện thành công lỗi trên bản cũ chưa ký .exe (Ransomware Program Blocked ngay khi đăng nhập).
+•	Kiểm chứng bản mới đã ký đầy đủ chữ ký số
+Tài liệu:
+11/12/2026
+100%
+Pending Tasks from Previous Weeks	:
+Mã CV
+Công việc
+Hiện trạng công việc
+Bước tiếp theo
+Thời gian kết thúc công việc theo yêu cầu
+Next Actions	:
+Process Management	:
+Công việc (Nội dung bên dưới có thể thay đổi)
+Trạng Thái
+Phiếu yêu cầu tính năng
+Viết test case
+Kiểm tra R&amp;D: Phiếu yêu cầu kiểm tra nội bộ
+Gửi yêu cầu kiểm tra
+Theo dõi và fix bugs
+Ghi chú một trong những tình trạng như sau:
+Không có
+Bàn giao sản phẩm
+Ghi chú một trong những tình trạng sau:
+Không có
+Tài liệu ISO
+Ký tên/ 	Signature
+Tô Trọng Nhân

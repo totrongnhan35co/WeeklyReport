@@ -1,0 +1,37 @@
+<w:tr w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w14:paraId="3FB38D9E" w14:textId="77777777">
+<w:trPr>
+<w:trHeight w:val="704"/>
+</w:trPr>
+<w:tc>
+<w:tcPr>
+<w:tcW w:w="21798" w:type="dxa"/>
+<w:gridSpan w:val="10"/>
+<w:tcBorders>
+<w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+<w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+</w:tcBorders>
+<w:vAlign w:val="center"/>
+<w:hideMark/>
+</w:tcPr>
+<w:p w14:paraId="10344123" w14:textId="77777777" w:rsidR="003F3BA8" w:rsidRPr="008A1E5D" w:rsidRDefault="003F3BA8">
+<w:pPr>
+<w:spacing w:line="360" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="008A1E5D">
+<w:rPr>
+<w:rFonts w:ascii="UTM Avo" w:hAnsi="UTM Avo" w:cs="Arial"/>
+<w:b/>
+<w:bCs/>
+</w:rPr>
+<w:t>Công việc</w:t>
+</w:r>
+</w:p>
+</w:tc>
+</w:tr>

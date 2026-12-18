@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Weekly Report Generator</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar" id="topbar" hidden>
+  <div class="brand">
+    <div class="brand-icon" aria-hidden="true">WR</div>
+    <div>
+      <h1>Weekly Report</h1>
+      <div class="sub">MDS.PED.WI27-FM01 v1.2</div>
+    </div>
+  </div>
+  <span class="spacer"></span>
+  <div class="topbar-tools">
+    <select id="speechLang" class="speech-lang" title="Ngôn ngữ nhận diện giọng nói">
+      <option value="vi-VN">🎙️ Tiếng Việt</option>
+      <option value="en-US">🎙️ English</option>
+    </select>
+    <span class="status-pill"><span id="dbDot" class="dot"></span> <span id="dbText">Đang kiểm tra…</span></span>
+    <button type="button" class="sm" id="btnAdminUsers" hidden>Quản lý tài khoản</button>
+    <div id="userPill" class="user-pill" hidden>
+      <button type="button" class="user-trigger" id="btnAccount" title="Hồ sơ & đổi mật khẩu">
+        <span class="user-avatar" id="userAvatar">U</span>
+        <span id="userName"></span>
+      </button>
+      <button type="button" class="sm ghost-btn" id="btnLogout" title="Đăng xuất">Thoát</button>
+    </div>
+  </div>
+</header>
+
+<!-- Full-Page Auth Screen -->
+<div id="authScreen" class="auth-layout" hidden>
+  <div class="auth-aside">
+    <div class="auth-aside-inner">
+      <div class="auth-logo-lg">WR</div>
+      <h2>Weekly Report Generator</h2>
+      <p class="auth-lead">Hệ thống lập và quản lý báo cáo tuần theo chuẩn biểu mẫu <strong>MDS.PED.WI27-FM01 v1.2</strong>.</p>
+      <ul class="auth-features">
+        <li>Quản lý báo cáo riêng biệt theo từng tài khoản</li>
+        <li>Xuất file Word (.docx) chuẩn khổ A3 Landscape</li>
+        <li>Hỗ trợ nhập liệu nhanh bằng giọng nói</li>
+      </ul>
+      <div class="auth-db-foot">
+        <span id="authDbDot" class="dot"></span>
+        <span id="authDbText">Đang kiểm tra kết nối…</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="auth-main">
+    <div class="auth-card">
+      <div class="auth-card-head">
+        <h3 id="authTitle">Đăng nhập</h3>
+        <p id="authSubtitle">Đăng nhập để truy cập báo cáo của bạn</p>
+      </div>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-auth="login">Đăng nhập</button>
+        <button type="button" class="auth-tab" data-auth="register">Đăng ký</button>
+      </div>
+      <form id="authForm" class="auth-form" novalidate>
+        <div class="field">
+          <label for="authUsername">Tên đăng nhập</label>
+          <input type="text" id="authUsername" autocomplete="username" placeholder="Nhập tên đăng nhập" required />
+        </div>
+        <div class="field" id="authFullNameWrap" hidden>
+          <label for="authFullName">Họ và tên</label>
+          <input type="text" id="authFullName" autocomplete="name" placeholder="Nguyễn Văn A" />
+        </div>
+        <div class="field">
+          <label for="authPassword">Mật khẩu</label>
+          <div class="pw-wrap">
+            <input type="password" id="authPassword" autocomplete="current-password" placeholder="Nhập mật khẩu" required />
+            <button type="button" class="pw-toggle" data-target="authPassword" title="Hiện / ẩn mật khẩu">👁</button>
+          </div>
+        </div>
+        <div class="field" id="authConfirmWrap" hidden>
+          <label for="authConfirm">Nhập lại mật khẩu</label>
+          <div class="pw-wrap">
+            <input type="password" id="authConfirm" autocomplete="new-password" placeholder="Nhập lại mật khẩu" />
+            <button type="button" class="pw-toggle" data-target="authConfirm" title="Hiện / ẩn mật khẩu">👁</button>
+          </div>
+        </div>
+        <div id="authError" class="auth-error" hidden></div>
+        <button type="submit" class="primary auth-submit" id="authSubmitBtn">Đăng nhập</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Main App Workspace -->
+<div class="app-shell" id="appShell" hidden>
+  <aside class="panel sidebar-panel">
+    <div class="panel-head">
+      <span>Báo cáo</span>
+      <span class="spacer"></span>
+      <button class="sm primary" id="btnNew">+ Tạo mới</button>
+    </div>
+    <div class="search-box">
+      <input type="search" id="searchReports" placeholder="Tìm kiếm báo cáo…" />
+      <select id="filterUser" class="filter-user" hidden title="Lọc theo tài khoản"></select>
+    </div>
+    <div id="reportList"><div class="empty">Đang tải…</div></div>
+  </aside>
+
+  <main class="workspace">
+    <div class="panel editor-panel">
+      <div class="panel-head">
+        <span id="editorTitle">Tạo báo cáo mới</span>
+        <span id="dirtyBadge" class="dirty-badge" hidden>Chưa lưu</span>
+        <span class="spacer"></span>
+        <button class="sm" id="btnPreview" title="Bật / tắt xem trước bản in">Xem trước</button>
+        <button class="sm" id="btnDuplicate" disabled title="Sao chép sang tuần kế tiếp (+7 ngày)">Sao chép tuần sau</button>
+        <button class="sm danger" id="btnDelete" disabled>Xóa</button>
+      </div>
+
+      <div class="editor-grid" id="editorGrid">
+        <div class="editor-main">
+          <!-- Collapsible General Info -->
+          <section class="info-card">
+            <div class="info-summary" id="infoToggle">
+              <div class="info-summary-text" id="infoSummaryText">Thông tin chung</div>
+              <span class="spacer"></span>
+              <span class="chevron" id="infoChevron">▾</span>
+            </div>
+            <div class="info-body" id="infoBody">
+              <div class="grid c4">
+                <div class="field">
+                  <label>Ngày / Date</label>
+                  <input type="date" id="report_date" />
+                </div>
+                <div class="field">
+                  <label>Người gửi / From</label>
+                  <input type="text" id="sender" placeholder="Nguyễn Văn A" />
+                </div>
+                <div class="field">
+                  <label>Người nhận / To</label>
+                  <input type="text" id="recipient" placeholder="Phòng / Nhóm nhận" />
+                </div>
+                <div class="field">
+                  <label>Nhóm / Group</label>
+                  <input type="text" id="group_name" placeholder="Tên nhóm" />
+                </div>
+              </div>
+              <div class="grid c3" style="margin-top:12px">
+                <div class="field">
+                  <label>Đồng gửi / Cc</label>
+                  <input type="text" id="cc" placeholder="Nguyễn Văn B" />
+                </div>
+                <div class="field">
+                  <label>Về việc / Subject</label>
+                  <input type="text" id="subject" value="Weekly Report" />
+                </div>
+                <div class="field">
+                  <label>Người ký / Signer</label>
+                  <input type="text" id="signer" placeholder="Nguyễn Văn A" />
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Project Tabs & Active Project Workspace -->
+          <div id="projectsWorkspace"></div>
+
+          <!-- Sticky Action Bar -->
+          <div class="actions sticky-actions">
+            <span class="hint" id="saveHint">Ctrl+S để lưu nhanh</span>
+            <span class="spacer"></span>
+            <button id="btnSave">Lưu</button>
+            <button id="btnSaveDocx" class="success">Lưu & Xuất .docx</button>
+          </div>
+        </div>
+
+        <!-- Optional Live Print Preview -->
+        <aside class="preview-pane" id="previewPane" hidden></aside>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- Account / Admin Modal -->
+<div id="modalBackdrop" class="modal-backdrop" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <span id="modalTitle">Tài khoản</span>
+      <span class="spacer"></span>
+      <button type="button" class="sm" id="btnCloseModal">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<datalist id="progressOptions">
+  <option value="100%"></option>
+  <option value="90%"></option>
+  <option value="75%"></option>
+  <option value="50%"></option>
+  <option value="25%"></option>
+  <option value="0%"></option>
+</datalist>
+
+<datalist id="processStatusOptions">
+  <option value="Hoàn thành"></option>
+  <option value="Đang thực hiện"></option>
+  <option value="Chưa thực hiện"></option>
+  <option value="Không có"></option>
+  <option value="N/A"></option>
+</datalist>
+
+<div id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
